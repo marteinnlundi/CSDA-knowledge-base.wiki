@@ -1,0 +1,15 @@
+# Labs
+
+Per-lab notes: goals, commands used, and key takeaways. Lab pages are the only place where
+environment-specific context (topology, machine names) is appropriate — still using
+placeholders for IPs and credentials.
+
+## Pages in this section
+
+- **[Lab 01 — Linux & Living off the Land](Labs/Lab-01-Linux-and-LotL)** — Linux command line basics; how an APT establishes persistence using only built-in tools
+
+## See also
+
+- **[Linux Command Reference](Linux)** — commands encountered in labs
+- **[Concepts](Concepts)** — background on techniques used in labs
+- **[Getting Started/Safety & Ethics](Getting-Started/Safety-and-Ethics)** — rules before running any lab technique

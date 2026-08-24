@@ -30,12 +30,12 @@ defending and attacking systems in controlled and open environments.
 - Be familiar with emerging European security standards.
 
 ## Quick navigation
-- **[Getting Started](Getting-Started/Conventions)** — conventions, contribution guide, safety
-- **[Linux Command Reference](Linux/File-and-Directory)** — files, users, processes, networking, logs
-- **[Tools](Tools/ssh)** — ssh, netcat, nmap, dig/nslookup
-- **[Concepts](Concepts/Jump-Host)** — jump hosts, reverse shells, LotL, APT, attack surface
-- **[References](References/Information-Sources)** — where to find current info
-- **[Labs](Labs/Lab-01-Linux-and-LotL)** — per-lab notes
+- **[Getting Started](Getting-Started)** — conventions, contribution guide, safety
+- **[Linux Command Reference](Linux)** — files, users, processes, networking, logs
+- **[Tools](Tools)** — ssh, netcat, nmap, dig/nslookup
+- **[Concepts](Concepts)** — jump hosts, reverse shells, LotL, APT, attack surface
+- **[References](References)** — where to find current info
+- **[Labs](Labs)** — per-lab notes
 
 ## Safety first
 Only test systems you own or have **written permission** to test. Read
