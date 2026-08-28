@@ -12,7 +12,8 @@ Read these to understand the *why* behind the techniques in the command referenc
 - **[Lateral Movement](Concepts/Lateral-Movement)** — how attackers move through a network after initial access
 - **[Living off the Land](Concepts/Living-off-the-Land)** — using built-in OS tools to avoid detection
 - **[Reverse Shell](Concepts/Reverse-Shell)** — attacker-initiated callback from a compromised host
-
+- **[Honeypot](Concepts/Honeypot)** — deliberately exposed service to observe attacker behaviour
+- **[Intrusion Detection](Concepts/Intrusion-Detection)** — IDS vs IPS; the detection layers used in Lab 02
 ## See also
 
 - **[Tools](Tools)** — the tools that implement these techniques

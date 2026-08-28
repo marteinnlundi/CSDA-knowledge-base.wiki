@@ -9,6 +9,11 @@ flags, and the security context — attacker or defender perspective.
 - **[netcat (nc)](Tools/netcat)** — raw TCP/UDP utility; used for banners, reverse shells, and file transfer
 - **[nmap](Tools/nmap)** — network and port scanner; host discovery and service fingerprinting
 - **[dig / nslookup](Tools/dig-nslookup)** — DNS queries; domain enumeration and reconnaissance
+- **[ufw](Tools/ufw)** — host firewall front-end; rule ordering and logging
+- **[psad](Tools/psad)** — port-scan attack detector; reads firewall logs
+- **[fail2ban](Tools/fail2ban)** — bans IPs on repeated failures/scans
+- **[tcpdump](Tools/tcpdump)** — packet capture for live inspection or Wireshark
+- **[honeypot.py](Tools/honeypot)** — minimal HTTP honeypot; logs full attacker requests (method, path, headers, body)
 
 ## See also
 

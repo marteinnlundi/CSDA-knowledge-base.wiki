@@ -7,6 +7,7 @@ placeholders for IPs and credentials.
 ## Pages in this section
 
 - **[Lab 01 — Linux & Living off the Land](Labs/Lab-01-Linux-and-LotL)** — Linux command line basics; how an APT establishes persistence using only built-in tools
+- **[Lab 02 — Firewall Monitoring, IDS & Honeypots](Labs/Lab-02-Monitoring-and-Honeypots)** — ufw/psad/fail2ban monitoring, packet capture, and a honeypot to observe attacker traffic
 
 ## See also
 
