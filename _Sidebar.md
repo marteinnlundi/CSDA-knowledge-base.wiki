@@ -24,6 +24,11 @@
 - [netcat (nc)](Tools/netcat)
 - [nmap](Tools/nmap)
 - [dig / nslookup](Tools/dig-nslookup)
+- [ufw](Tools/ufw)
+- [psad](Tools/psad)
+- [fail2ban](Tools/fail2ban)
+- [tcpdump](Tools/tcpdump)
+- [honeypot.py](Tools/honeypot)
 
 **[Concepts](Concepts)**
 - [Jump Host](Concepts/Jump-Host)
@@ -33,6 +38,8 @@
 - [Lateral Movement](Concepts/Lateral-Movement)
 - [Attack Surface](Concepts/Attack-Surface)
 - [CIA Triad & Threats](Concepts/CIA-Triad-and-Threats)
+- [Honeypot](Concepts/Honeypot)
+- [Intrusion Detection](Concepts/Intrusion-Detection)
 
 **Defence**
 - [Overview](Defence/Overview)
@@ -42,3 +49,4 @@
 
 **[Labs](Labs)**
 - [Lab 01 — Linux & LotL](Labs/Lab-01-Linux-and-LotL)
+- [Lab 02 — Monitoring & Honeypots](Labs/Lab-02-Monitoring-and-Honeypots)
