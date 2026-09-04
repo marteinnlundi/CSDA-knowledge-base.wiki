@@ -50,3 +50,4 @@
 **[Labs](Labs)**
 - [Lab 01 — Linux & LotL](Labs/Lab-01-Linux-and-LotL)
 - [Lab 02 — Monitoring & Honeypots](Labs/Lab-02-Monitoring-and-Honeypots)
+- [Lab 03 — Web SQLi & Reverse Shell](Labs/Lab-03-Web-SQLi-and-Reverse-Shell)
