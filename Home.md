@@ -1,62 +1,89 @@
-# Computer Security — Defence Against the Dark Arts · Course Wiki
+# T-742-CSDA — Computer Security: Defence Against the Dark Arts
 
-A knowledge base for commands, tools, concepts, and attack/defence techniques covered in this course. Focus: modern cyber defence — active and passive — in the era of AI and state cyber warfare.
+A course wiki built entirely from `data/` — the assigned readings and lecture slides for CSDA-2026. Five weeks, five labs, and a cross-linked knowledge base of terms, tools, how-tos, vulnerabilities, and real-world case studies.
 
-> All entries use **placeholders** (e.g. `<target-ip>`, `<port>`). Never commit real hostnames, IPs, credentials, or personal data. See **[Conventions](Getting-Started/Conventions)**.
-
----
-
-## What this wiki contains
-
-| Section | Contents |
-|---------|---------|
-| **[Linux](Linux)** | Command reference — files, users, processes, networking, logs, scheduling |
-| **[Windows](Windows/Overview)** | Windows access control, Active Directory, PowerShell |
-| **[Tools](Tools)** | ssh, nmap, netcat, ufw, psad, fail2ban, tcpdump, sqlmap, dirb, honeypot, and more |
-| **[Concepts](Concepts)** | Threat model, attack techniques, access control, web attacks, browser security |
-| **[Defence](Defence/Overview)** | Defensive strategies, principles, hardening guidance |
-| **[Labs](Labs)** | Step-by-step how-to notes for each lab |
-| **[References](References)** | Where to find current security information |
+> [!WARNING]
+> **Placeholders only**
+> Lab pages use `<target-ip>`, `<jump-host-ip>`, `<user>`, `<port>` and similar in place of real infrastructure addresses and credentials. Never commit real IPs, hostnames, or passwords to this wiki.
 
 ---
 
-## Course overview
+## Reading
 
-The course examines theory and practice of modern cybersecurity with emphasis on active and passive defence: common programming flaws, red team / blue team activity, introductory cryptography, security architectures, mobile security, and state-based cyber warfare. AI tools are used throughout.
+One page per week — a TLDR of that week's assigned readings.
 
-Labs build Windows and Linux operating/network knowledge and give practical experience defending and attacking systems in controlled and open environments.
+- [[Week 01 - Course Introduction and the New Era of AI]]
+- [[Week 02 - Scanners Live in Vain]]
+- [[Week 03 - Access Control and Privilege Escalation]]
+- [[Week 04 - The Wild Wide Web]]
+- [[Week 05 - Man-in-the-Middle and Injection Attacks]]
 
-### Learning outcomes
+## Labs
 
-- Identify common security flaws in applications on Windows and Linux.
-- Understand the challenges of monitoring environments for violations.
-- Analyse a small business and build a strategic defence plan.
-- Understand contingency planning: business continuity, disaster recovery, incident response.
-- Know sources of current information (conferences, bug bounties, mailing lists).
-- Know the tool landscape for vulnerability assessment — including AI-assisted attacks.
-- Identify insecure practices and procedures.
-- Be familiar with emerging European security standards.
+Walkthroughs and the actual commands used. Labs 01–03 include full worked walkthroughs; Labs 04–05 are written from the instructor's lab description only (no completed walkthrough exists yet — see the note at the top of each page).
+
+- [[Lab 01 - Linux Command Line and Living off the Land]]
+- [[Lab 02 - Firewall Monitoring, IDS and Honeypots]]
+- [[Lab 03 - Web App, SQL Injection and Reverse Shell]]
+- [[Lab 04 - Automated Web Scanning and an AI-Generated Web App]]
+- [[Lab 05 - Exposing the AI-Generated Site to the Internet]]
+
+## KnowledgeBase
+
+### Terminology — definitions of key terms
+
+Social engineering & threat categories · [[CIA Triad]] · [[Categories of Security Threat]] · [[Vishing]] · [[Pharming]] · [[Business Email Compromise (BEC)]] · [[Email Account Compromise (EAC)]] · [[Romance Scam]] · [[Spoofing]] · [[Honeypot]]
+
+Network & protocols · [[Demilitarized Zone (DMZ)]] · [[Network Address Translation (NAT)]] · [[UPnP]] · [[Internet Control Message Protocol (ICMP)]] · [[MTU and Packet Fragmentation]] · [[Broadcast Storm]] · [[LAMP Stack]] · [[Fischer Consensus (FLP Impossibility)]]
+
+Access control & identity · [[Attack Surface]] · [[Reference Monitor]] · [[DAC, MAC and RBAC]] · [[Access Control List vs Capability]] · [[UID, GID and EUID]] · [[Setuid and Setgid]] · [[Sticky Bit]] · [[Quis Custodiet Ipsos Custodes]]
+
+Windows / Active Directory · [[Kerberos]] · [[RADIUS]] · [[LDAP]] · [[PAM (Pluggable Authentication Modules)]] · [[Active Directory]] · [[Active Directory Forests, Trees and OUs]] · [[Active Directory Federation Services (ADFS)]] · [[Read-Only Domain Controller (RODC)]]
+
+Web & hardware defence mechanisms · [[Same-Origin Policy]] · [[Content Security Policy (CSP)]] · [[HTTP Strict Transport Security (HSTS)]] · [[Intel Management Engine (ME)]]
+
+Attacker tradecraft · [[Advanced Persistent Threat (APT)]] · [[Living off the Land]] · [[Jump Host]] · [[Reverse Shell]] · [[Lateral Movement]]
+
+### HowTo — things you need to know how to do
+
+[[How to Identify an Attack Surface]] · [[How to Find Setuid Backdoors on Linux]] · [[How to Set Up mitmproxy]] · [[How to Read Browser Cookies from the Command Line]] · [[How to Manage Unix File Permissions and ACLs]] · [[How to Manually Test for SQL Injection]] · [[How to Connect Through a Jump Host (ProxyJump)]] · [[How to Bypass a Naive XSS Filter]] · [[How to Set Up a Reverse or Bind Shell]] · [[How to Investigate a Suspicious Scanning IP]]
+
+### CommandLine — tools & commands
+
+Recon & exploitation · [[nmap]] · [[netcat]] · [[masscan and zmap]] · [[netdiscover]] · [[mitmproxy]] · [[sqlmap]] · [[delorean]] · [[THC Hydra]] · [[BeEF]] · [[Directory Brute-Forcing (dirb and gobuster)]] · [[searchsploit]] · [[nikto]] · [[OWASP ZAP]] · [[Firewalk]]
+
+Permissions & filesystem · [[chmod, setuid and setgid]] · [[getfacl, setfacl and chacl]] · [[sqlite3 for Browser Cookies]]
+
+Monitoring & defence · [[Network IDS Tools (Snort, Suricata and Zeek)]] · [[Host IDS Tools (OSSEC and Samhain)]] · [[ufw]] · [[psad]] · [[fail2ban]] · [[tcpdump]] · [[ssh]]
+
+### Vulnerabilities — types of vulnerabilities, how they work
+
+Web · [[Cross-Site Scripting (XSS)]] · [[Cross-Site Request Forgery (CSRF)]] · [[XML External Entity (XXE) Injection]] · [[Clickjacking]] · [[SQL Injection]] · [[LDAP Injection]] · [[Shell Command Injection]] · [[IDOR (Indirect Object Reference)]] · [[JWT Vulnerabilities and Attacks]] · [[Broken Authentication and Session Attacks]]
+
+Privilege & platform · [[Windows Privilege Escalation]] · [[Linux Privilege Escalation]] · [[Hardware Backdoors and Firmware Implants]] · [[Spectre and Speculative Execution Attacks]]
+
+Network · [[Router and NAT Attacks]] · [[Man-in-the-Middle Attacks (ARP, DNS and DHCP Spoofing)]] · [[SSL Stripping and HSTS Bypass]]
+
+### UseCases — real-world scenarios & applications
+
+[[The Raspberry Pi in the Network Closet]] · [[The OpenAI-Hugging Face Agentic Breach]] · [[Hacking Slack via postMessage and WebSocket Reconnect]] · [[Conti Ransomware and Intel ME Firmware Implants]] · [[God Mode Unlocked - A Hardware Backdoor in the VIA C3]] · [[Defeating SSL in Practice - The Original sslstrip Test]] · [[A Conspiracy to Kill IE6]] · [[State of Ransomware 2025 (Kaspersky)]] · [[Cost of a Data Breach 2025 (IBM)]] · [[The DNS Unlocker Adware Campaign]] · [[Bypassing a Load Balancer via Nmap Banner Grabbing]]
 
 ---
 
-## Safety first
+## Quick navigation by theme
 
-Only test systems you own or have **written permission** to test. Read **[Safety and Ethics](Getting-Started/Safety-and-Ethics)** before doing anything in a lab.
+| Theme | Start here |
+|---|---|
+| Reconnaissance & scanning | [[nmap]] · [[Attack Surface]] · [[Bypassing a Load Balancer via Nmap Banner Grabbing]] |
+| Web app attacks | [[SQL Injection]] · [[Cross-Site Scripting (XSS)]] · [[Cross-Site Request Forgery (CSRF)]] |
+| Network MitM | [[Man-in-the-Middle Attacks (ARP, DNS and DHCP Spoofing)]] · [[SSL Stripping and HSTS Bypass]] · [[mitmproxy]] |
+| Access control & identity | [[DAC, MAC and RBAC]] · [[Active Directory]] · [[Windows Privilege Escalation]] · [[Linux Privilege Escalation]] |
+| Monitoring & defence | [[ufw]] · [[psad]] · [[fail2ban]] · [[tcpdump]] · [[Honeypot]] |
+| Hardware & firmware | [[Intel Management Engine (ME)]] · [[Hardware Backdoors and Firmware Implants]] · [[Spectre and Speculative Execution Attacks]] |
+| Getting a shell | [[Reverse Shell]] · [[How to Set Up a Reverse or Bind Shell]] · [[netcat]] |
 
 ---
 
-## Quick navigation
+## Source material
 
-**By topic:**
-- Network security → **[Linux/Networking](Linux/Networking)** · **[Tools/nmap](Tools/nmap)** · **[Tools/ufw](Tools/ufw)** · **[Tools/tcpdump](Tools/tcpdump)**
-- Web attacks → **[Concepts/SQL-Injection](Concepts/SQL-Injection)** · **[Concepts/XSS](Concepts/XSS)** · **[Concepts/CSRF](Concepts/CSRF)** · **[Concepts/IDOR](Concepts/IDOR)**
-- Browser security → **[Concepts/Browser-Security](Concepts/Browser-Security)** · **[Concepts/Same-Origin-Policy](Concepts/Same-Origin-Policy)**
-- Access control → **[Concepts/Access-Control-Linux](Concepts/Access-Control-Linux)** · **[Concepts/Access-Control-Windows](Concepts/Access-Control-Windows)**
-- Getting a shell → **[Concepts/Reverse-Shell](Concepts/Reverse-Shell)** · **[Tools/netcat](Tools/netcat)**
-- Privilege escalation → **[Concepts/Privilege-Escalation](Concepts/Privilege-Escalation)**
-- Monitoring & detection → **[Concepts/Intrusion-Detection](Concepts/Intrusion-Detection)** · **[Concepts/Honeypot](Concepts/Honeypot)**
-
-**By lab:**
-- **[Lab 01](Labs/Lab-01-Linux-and-LotL)** — Linux basics, LotL, jump host, reverse shell, log analysis
-- **[Lab 02](Labs/Lab-02-Monitoring-and-Honeypots)** — ufw, psad, fail2ban, tcpdump, honeypot
-- **[Lab 03](Labs/Lab-03-Web-SQLi-and-Reverse-Shell)** — nmap, dirb, sqlmap, credential reuse, sudo privesc, reverse shell
+Built from `data/` only — 5 lecture decks (L1–L5), 5 weekly reading-source notes, and 5 lab description PDFs (cross-referenced with the previously-run labs' recorded walkthroughs for Labs 01–03). The old wiki is preserved, untouched, in `_old/`.

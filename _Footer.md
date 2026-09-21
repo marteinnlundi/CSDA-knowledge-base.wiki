@@ -1,1 +1,0 @@
-_Course knowledge base · Use placeholders, never commit real IPs, credentials, or personal data · Only test systems you have **written permission** to test · [Conventions](Getting-Started/Conventions)_
