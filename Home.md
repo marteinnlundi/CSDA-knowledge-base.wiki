@@ -1,6 +1,6 @@
 # T-742-CSDA — Computer Security: Defence Against the Dark Arts
 
-A course wiki built entirely from `data/` — the assigned readings and lecture slides for CSDA-2026. Five weeks, five labs, and a cross-linked knowledge base of terms, tools, how-tos, vulnerabilities, and real-world case studies.
+A course wiki built entirely from `data/` — the assigned readings and lecture slides for CSDA-2026. Six weeks, five labs, and a cross-linked knowledge base of terms, tools, how-tos, vulnerabilities, and real-world case studies.
 
 > [!WARNING]
 > **Placeholders only**
@@ -17,10 +17,11 @@ One page per week — a TLDR of that week's assigned readings.
 - [[Week 03 - Access Control and Privilege Escalation]]
 - [[Week 04 - The Wild Wide Web]]
 - [[Week 05 - Man-in-the-Middle and Injection Attacks]]
+- [[Week 06 - Defence in Depth]]
 
 ## Labs
 
-Walkthroughs and the actual commands used. Labs 01–03 include full worked walkthroughs; Labs 04–05 are written from the instructor's lab description only (no completed walkthrough exists yet — see the note at the top of each page).
+Walkthroughs and the actual commands used. Labs 01–03 include full worked walkthroughs; Labs 04–05 are written from the instructor's lab description only (no completed walkthrough exists yet — see the note at the top of each page). No Lab 06 description has been assigned yet.
 
 - [[Lab 01 - Linux Command Line and Living off the Land]]
 - [[Lab 02 - Firewall Monitoring, IDS and Honeypots]]
@@ -44,17 +45,19 @@ Web & hardware defence mechanisms · [[Same-Origin Policy]] · [[Content Securit
 
 Attacker tradecraft · [[Advanced Persistent Threat (APT)]] · [[Living off the Land]] · [[Jump Host]] · [[Reverse Shell]] · [[Lateral Movement]]
 
+Defence & architecture · [[Defence in Depth]] · [[Deep Packet Inspection (DPI)]] · [[Simple Network Management Protocol (SNMP)]] · [[IPsec]] · [[Software-Defined Networking (SDN)]]
+
 ### HowTo — things you need to know how to do
 
-[[How to Identify an Attack Surface]] · [[How to Find Setuid Backdoors on Linux]] · [[How to Set Up mitmproxy]] · [[How to Read Browser Cookies from the Command Line]] · [[How to Manage Unix File Permissions and ACLs]] · [[How to Manually Test for SQL Injection]] · [[How to Connect Through a Jump Host (ProxyJump)]] · [[How to Bypass a Naive XSS Filter]] · [[How to Set Up a Reverse or Bind Shell]] · [[How to Investigate a Suspicious Scanning IP]]
+[[How to Identify an Attack Surface]] · [[How to Find Setuid Backdoors on Linux]] · [[How to Set Up mitmproxy]] · [[How to Read Browser Cookies from the Command Line]] · [[How to Manage Unix File Permissions and ACLs]] · [[How to Manually Test for SQL Injection]] · [[How to Connect Through a Jump Host (ProxyJump)]] · [[How to Bypass a Naive XSS Filter]] · [[How to Set Up a Reverse or Bind Shell]] · [[How to Investigate a Suspicious Scanning IP]] · [[How to Harden a Linux Host (Baseline Checklist)]]
 
 ### CommandLine — tools & commands
 
-Recon & exploitation · [[nmap]] · [[netcat]] · [[masscan and zmap]] · [[netdiscover]] · [[mitmproxy]] · [[sqlmap]] · [[delorean]] · [[THC Hydra]] · [[BeEF]] · [[Directory Brute-Forcing (dirb and gobuster)]] · [[searchsploit]] · [[nikto]] · [[OWASP ZAP]] · [[Firewalk]]
+Recon & exploitation · [[nmap]] · [[netcat]] · [[masscan and zmap]] · [[netdiscover]] · [[mitmproxy]] · [[sqlmap]] · [[delorean]] · [[THC Hydra]] · [[BeEF]] · [[Directory Brute-Forcing (dirb and gobuster)]] · [[searchsploit]] · [[nikto]] · [[OWASP ZAP]] · [[Firewalk]] · [[Vulnerability Scanners (Nessus, OpenVAS and OpenSCAP)]]
 
 Permissions & filesystem · [[chmod, setuid and setgid]] · [[getfacl, setfacl and chacl]] · [[sqlite3 for Browser Cookies]]
 
-Monitoring & defence · [[Network IDS Tools (Snort, Suricata and Zeek)]] · [[Host IDS Tools (OSSEC and Samhain)]] · [[ufw]] · [[psad]] · [[fail2ban]] · [[tcpdump]] · [[ssh]]
+Monitoring & defence · [[Network IDS Tools (Snort, Suricata and Zeek)]] · [[Host IDS Tools (OSSEC and Samhain)]] · [[ufw]] · [[psad]] · [[fail2ban]] · [[tcpdump]] · [[ssh]] · [[Network Monitoring Tools (Nagios, Zabbix and rrdtool)]] · [[Pi-hole]]
 
 ### Vulnerabilities — types of vulnerabilities, how they work
 
@@ -62,11 +65,11 @@ Web · [[Cross-Site Scripting (XSS)]] · [[Cross-Site Request Forgery (CSRF)]] �
 
 Privilege & platform · [[Windows Privilege Escalation]] · [[Linux Privilege Escalation]] · [[Hardware Backdoors and Firmware Implants]] · [[Spectre and Speculative Execution Attacks]]
 
-Network · [[Router and NAT Attacks]] · [[Man-in-the-Middle Attacks (ARP, DNS and DHCP Spoofing)]] · [[SSL Stripping and HSTS Bypass]]
+Network · [[Router and NAT Attacks]] · [[Man-in-the-Middle Attacks (ARP, DNS and DHCP Spoofing)]] · [[SSL Stripping and HSTS Bypass]] · [[VLAN Attacks (Hopping, MAC Flooding and STP Manipulation)]]
 
 ### UseCases — real-world scenarios & applications
 
-[[The Raspberry Pi in the Network Closet]] · [[The OpenAI-Hugging Face Agentic Breach]] · [[Hacking Slack via postMessage and WebSocket Reconnect]] · [[Conti Ransomware and Intel ME Firmware Implants]] · [[God Mode Unlocked - A Hardware Backdoor in the VIA C3]] · [[Defeating SSL in Practice - The Original sslstrip Test]] · [[A Conspiracy to Kill IE6]] · [[State of Ransomware 2025 (Kaspersky)]] · [[Cost of a Data Breach 2025 (IBM)]] · [[The DNS Unlocker Adware Campaign]] · [[Bypassing a Load Balancer via Nmap Banner Grabbing]]
+[[The Raspberry Pi in the Network Closet]] · [[The OpenAI-Hugging Face Agentic Breach]] · [[Hacking Slack via postMessage and WebSocket Reconnect]] · [[Conti Ransomware and Intel ME Firmware Implants]] · [[God Mode Unlocked - A Hardware Backdoor in the VIA C3]] · [[Defeating SSL in Practice - The Original sslstrip Test]] · [[A Conspiracy to Kill IE6]] · [[State of Ransomware 2025 (Kaspersky)]] · [[Cost of a Data Breach 2025 (IBM)]] · [[The DNS Unlocker Adware Campaign]] · [[Bypassing a Load Balancer via Nmap Banner Grabbing]] · [[ESXi Hypervisor Ransomware (Babuk, ALPHV, LockBit and Others)]] · [[Smart TVs and Voice Assistants Leaking Private Data]] · [[The Burglar for Hire - Physical Penetration Testing]]
 
 ---
 
@@ -78,12 +81,13 @@ Network · [[Router and NAT Attacks]] · [[Man-in-the-Middle Attacks (ARP, DNS a
 | Web app attacks | [[SQL Injection]] · [[Cross-Site Scripting (XSS)]] · [[Cross-Site Request Forgery (CSRF)]] |
 | Network MitM | [[Man-in-the-Middle Attacks (ARP, DNS and DHCP Spoofing)]] · [[SSL Stripping and HSTS Bypass]] · [[mitmproxy]] |
 | Access control & identity | [[DAC, MAC and RBAC]] · [[Active Directory]] · [[Windows Privilege Escalation]] · [[Linux Privilege Escalation]] |
-| Monitoring & defence | [[ufw]] · [[psad]] · [[fail2ban]] · [[tcpdump]] · [[Honeypot]] |
+| Monitoring & defence | [[ufw]] · [[psad]] · [[fail2ban]] · [[tcpdump]] · [[Honeypot]] · [[Network Monitoring Tools (Nagios, Zabbix and rrdtool)]] |
 | Hardware & firmware | [[Intel Management Engine (ME)]] · [[Hardware Backdoors and Firmware Implants]] · [[Spectre and Speculative Execution Attacks]] |
 | Getting a shell | [[Reverse Shell]] · [[How to Set Up a Reverse or Bind Shell]] · [[netcat]] |
+| Defence in depth & cost-benefit | [[Defence in Depth]] · [[How to Harden a Linux Host (Baseline Checklist)]] · [[VLAN Attacks (Hopping, MAC Flooding and STP Manipulation)]] |
 
 ---
 
 ## Source material
 
-Built from `data/` only — 5 lecture decks (L1–L5), 5 weekly reading-source notes, and 5 lab description PDFs (cross-referenced with the previously-run labs' recorded walkthroughs for Labs 01–03). The old wiki is preserved, untouched, in `_old/`.
+Built from `data/` only — 6 lecture decks (L1–L6), 6 weekly reading-source notes, and 5 lab description PDFs (cross-referenced with the previously-run labs' recorded walkthroughs for Labs 01–03). The old wiki is preserved, untouched, in `_old/`.

@@ -61,4 +61,5 @@ Explains [LDAP injection](https://en.wikipedia.org/wiki/LDAP_injection) — feed
 
 - **KnowledgeBase:** [[SSL Stripping and HSTS Bypass]] · [[Man-in-the-Middle Attacks (ARP, DNS and DHCP Spoofing)]] · [[LDAP Injection]] · [[mitmproxy]]
 - **Previous week:** [[Week 04 - The Wild Wide Web]]
+- **Next week:** [[Week 06 - Defence in Depth]]
 - **Lab:** [[Lab 05 - Exposing the AI-Generated Site to the Internet]]
