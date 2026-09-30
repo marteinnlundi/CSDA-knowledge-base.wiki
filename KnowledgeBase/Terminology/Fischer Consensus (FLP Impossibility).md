@@ -17,5 +17,5 @@ This is part of why the course frames hierarchical, centralised systems as tradi
 ## See also
 
 - [[Broadcast Storm]]
-- [[Reference Monitor]] · [[Quis Custodiet Ipsos Custodes]]
-- Reading: [[Week 03 - Access Control and Privilege Escalation]]
+- [[Reference Monitor]] · [[Quis Custodiet Ipsos Custodes]] · [[Zero Trust Architecture (Zero Trust Computing)]]
+- Reading: [[Week 03 - Access Control and Privilege Escalation]] · [[Week 07 - Windows Inside]]

@@ -76,3 +76,4 @@ Alexa and Google Home rely on voice-only, single-factor authentication with no p
 
 - **KnowledgeBase:** [[Defence in Depth]] · [[Deep Packet Inspection (DPI)]] · [[VLAN Attacks (Hopping, MAC Flooding and STP Manipulation)]] · [[Vulnerability Scanners (Nessus, OpenVAS and OpenSCAP)]] · [[Network Monitoring Tools (Nagios, Zabbix and rrdtool)]] · [[How to Harden a Linux Host (Baseline Checklist)]]
 - **Previous week:** [[Week 05 - Man-in-the-Middle and Injection Attacks]]
+- **Next week:** [[Week 07 - Windows Inside]]

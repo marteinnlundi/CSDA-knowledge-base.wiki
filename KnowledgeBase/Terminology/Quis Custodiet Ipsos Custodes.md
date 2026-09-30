@@ -10,7 +10,10 @@ Every access-control system needs a [[Reference Monitor]] — the component ever
 
 This shows up concretely in the course's list of access-control problems: enforcement mechanisms like passwords and tokens can be spoofed or cracked given enough effort; a single point of failure in a centralised system is exactly this problem made literal; and even revoking access assumes the revocation mechanism itself hasn't been undermined.
 
+This is also the unresolved catch in [[Zero Trust Architecture (Zero Trust Computing)|zero trust computing]]: "continuously verify" just relocates the trust problem to whatever does the verifying, rather than eliminating it.
+
 ## See also
 
 - [[Reference Monitor]] · [[DAC, MAC and RBAC]] · [[Access Control List vs Capability]]
-- Reading: [[Week 03 - Access Control and Privilege Escalation]]
+- [[Zero Trust Architecture (Zero Trust Computing)]] · [[Fischer Consensus (FLP Impossibility)]]
+- Reading: [[Week 03 - Access Control and Privilege Escalation]] · [[Week 07 - Windows Inside]]
