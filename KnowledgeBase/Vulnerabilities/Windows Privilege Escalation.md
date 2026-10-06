@@ -18,7 +18,7 @@
 
 | Tool | Role |
 |---|---|
-| [BloodHound](https://github.com/BloodHoundAD/BloodHound) | Maps AD attack paths (who can reach Domain Admin, and how) |
+| [BloodHound](https://github.com/BloodHoundAD/BloodHound) | Maps AD attack paths (who can reach Domain Admin, and how). See [[BloodHound]]. |
 | WinPEAS | Automated Windows privilege-escalation enumeration |
 | PowerUp | PowerShell privesc enumeration/exploitation |
 | Seatbelt | Host-based situational-awareness enumeration |

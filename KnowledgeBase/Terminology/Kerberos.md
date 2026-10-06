@@ -26,4 +26,5 @@ This two-step ticket design is what lets a user authenticate once and then reach
 
 - [[Active Directory]] · [[PAM (Pluggable Authentication Modules)]] · [[RADIUS]] · [[LDAP]]
 - [[Windows Privilege Escalation]] · [[SPN (Service Principal Name)]] · [[Mimikatz]] · [[LSASS (Local Security Authority Subsystem Service)]]
-- Reading: [[Week 03 - Access Control and Privilege Escalation]] · [[Week 07 - Windows Inside]]
+- [[Single Sign-On (SSO)]] · [[Identity and Access Management (IAM)]]
+- Reading: [[Week 03 - Access Control and Privilege Escalation]] · [[Week 07 - Windows Inside]] · [[Week 08 - Identity and Access Management]]

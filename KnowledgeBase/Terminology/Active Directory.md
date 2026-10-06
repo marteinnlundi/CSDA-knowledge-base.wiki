@@ -51,4 +51,5 @@ For any centralised system like AD, the lecture frames the right questions as: w
 - [[Kerberos]] · [[Windows Privilege Escalation]] · [[DAC, MAC and RBAC]]
 - [[SID, RID and GUID (Windows Identifiers)]] · [[SPN (Service Principal Name)]] · [[SAM (Security Account Manager)]] · [[LSASS (Local Security Authority Subsystem Service)]]
 - [[Zero Trust Architecture (Zero Trust Computing)]] · [[The Hafnium Exchange Attack (ProxyLogon)]]
-- Reading: [[Week 03 - Access Control and Privilege Escalation]] · [[Week 07 - Windows Inside]]
+- [[How to Harden Active Directory (Baseline Checklist)]] · [[BloodHound]] · [[Identity and Access Management (IAM)]]
+- Reading: [[Week 03 - Access Control and Privilege Escalation]] · [[Week 07 - Windows Inside]] · [[Week 08 - Identity and Access Management]]

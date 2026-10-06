@@ -80,3 +80,4 @@ How-to for enabling the Local Group Policy Editor, not installed by default on H
 
 - **KnowledgeBase:** [[Active Directory]] · [[Kerberos]] · [[Windows Privilege Escalation]] · [[Zero Trust Architecture (Zero Trust Computing)]] · [[SID, RID and GUID (Windows Identifiers)]] · [[SPN (Service Principal Name)]] · [[LSASS (Local Security Authority Subsystem Service)]] · [[SAM (Security Account Manager)]] · [[Mimikatz]] · [[Sysinternals Suite (PsExec, TCPView, AccessChk and More)]] · [[PowerShell]] · [[Windows Defender and AMSI (Antimalware Scan Interface)]] · [[AppLocker and Group Policy (gpedit.msc)]]
 - **Previous week:** [[Week 06 - Defence in Depth]]
+- **Next week:** [[Week 08 - Identity and Access Management]]

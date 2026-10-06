@@ -15,5 +15,6 @@ Federation trust is a way of deliberately widening the AD security boundary — 
 ## See also
 
 - [[Active Directory]] · [[Active Directory Forests, Trees and OUs]]
+- [[Federated Identity (OIDC, SAML and Entra ID)]] · [[Single Sign-On (SSO)]]
 - [[Attack Surface]]
 - Reading: [[Week 03 - Access Control and Privilege Escalation]]
