@@ -1,6 +1,6 @@
 # T-742-CSDA — Computer Security: Defence Against the Dark Arts
 
-A course wiki built entirely from `data/` — the assigned readings and lecture slides for CSDA-2026. Eight weeks, five labs, and a cross-linked knowledge base of terms, tools, how-tos, vulnerabilities, and real-world case studies.
+A course wiki built entirely from `data/` — the assigned readings and lecture slides for CSDA-2026. Nine weeks, five labs, and a cross-linked knowledge base of terms, tools, how-tos, vulnerabilities, and real-world case studies.
 
 > [!WARNING]
 > **Placeholders only**
@@ -20,6 +20,7 @@ One page per week — a TLDR of that week's assigned readings.
 - [[Week 06 - Defence in Depth]]
 - [[Week 07 - Windows Inside]]
 - [[Week 08 - Identity and Access Management]]
+- [[Week 09 - Fuzzing and Other Animals]]
 
 ## Labs
 
@@ -47,6 +48,8 @@ Windows / Active Directory · [[Kerberos]] · [[RADIUS]] · [[LDAP]] · [[PAM (P
 
 Web & hardware defence mechanisms · [[Same-Origin Policy]] · [[Content Security Policy (CSP)]] · [[HTTP Strict Transport Security (HSTS)]] · [[Intel Management Engine (ME)]]
 
+Memory safety & fuzzing · [[Fuzzing]] · [[Stack Canaries]] · [[Adversarial Machine Learning]]
+
 Attacker tradecraft · [[Advanced Persistent Threat (APT)]] · [[Remote Access Trojan (RAT)]] · [[Living off the Land]] · [[Jump Host]] · [[Reverse Shell]] · [[Lateral Movement]] · [[Password Spraying and Credential Stuffing]]
 
 Defence & architecture · [[Defence in Depth]] · [[Zero Trust Architecture (Zero Trust Computing)]] · [[Deep Packet Inspection (DPI)]] · [[Simple Network Management Protocol (SNMP)]] · [[IPsec]] · [[Software-Defined Networking (SDN)]] · [[SIEM (Security Information and Event Management)]] · [[SOC (Security Operations Centre)]] · [[Signature vs Anomaly Detection]]
@@ -59,6 +62,8 @@ Defence & architecture · [[Defence in Depth]] · [[Zero Trust Architecture (Zer
 
 Recon & exploitation · [[nmap]] · [[netcat]] · [[masscan and zmap]] · [[netdiscover]] · [[mitmproxy]] · [[sqlmap]] · [[delorean]] · [[THC Hydra]] · [[BeEF]] · [[Directory Brute-Forcing (dirb and gobuster)]] · [[searchsploit]] · [[nikto]] · [[OWASP ZAP]] · [[Firewalk]] · [[Vulnerability Scanners (Nessus, OpenVAS and OpenSCAP)]] · [[SMB Enumeration Tools (enum4linux, netexec, smbclient and smbmap)]]
 
+Fuzzing · [[AFL and AFL++ (American Fuzzy Lop)]] · [[OSS-Fuzz and ClusterFuzz]] · [[Web Fuzzers (ffuf and wfuzz)]] · [[Protocol Fuzzers (Spike, Fuzzowski and Autodafe)]] · [[Embedded Fuzzing (Renode and Zephyr)]]
+
 Permissions & filesystem · [[chmod, setuid and setgid]] · [[getfacl, setfacl and chacl]] · [[sqlite3 for Browser Cookies]]
 
 Monitoring & defence · [[Network IDS Tools (Snort, Suricata and Zeek)]] · [[Host IDS Tools (OSSEC and Samhain)]] · [[ufw]] · [[psad]] · [[fail2ban]] · [[tcpdump]] · [[ssh]] · [[Network Monitoring Tools (Nagios, Zabbix and rrdtool)]] · [[Pi-hole]]
@@ -69,13 +74,13 @@ Windows internals · [[PowerShell]] · [[Sysinternals Suite (PsExec, TCPView, Ac
 
 Web · [[Cross-Site Scripting (XSS)]] · [[Cross-Site Request Forgery (CSRF)]] · [[XML External Entity (XXE) Injection]] · [[Clickjacking]] · [[SQL Injection]] · [[LDAP Injection]] · [[Shell Command Injection]] · [[IDOR (Indirect Object Reference)]] · [[JWT Vulnerabilities and Attacks]] · [[Broken Authentication and Session Attacks]]
 
-Privilege & platform · [[Windows Privilege Escalation]] · [[Linux Privilege Escalation]] · [[Login Screen Bypass (Sticky Keys and utilman.exe)]] · [[Hardware Backdoors and Firmware Implants]] · [[Spectre and Speculative Execution Attacks]]
+Privilege & platform · [[Windows Privilege Escalation]] · [[Linux Privilege Escalation]] · [[Login Screen Bypass (Sticky Keys and utilman.exe)]] · [[Hardware Backdoors and Firmware Implants]] · [[Spectre and Speculative Execution Attacks]] · [[Buffer Overflow (Stack Smashing)]]
 
 Network · [[Router and NAT Attacks]] · [[Man-in-the-Middle Attacks (ARP, DNS and DHCP Spoofing)]] · [[SSL Stripping and HSTS Bypass]] · [[VLAN Attacks (Hopping, MAC Flooding and STP Manipulation)]]
 
 ### UseCases — real-world scenarios & applications
 
-[[The Raspberry Pi in the Network Closet]] · [[The OpenAI-Hugging Face Agentic Breach]] · [[Hacking Slack via postMessage and WebSocket Reconnect]] · [[Conti Ransomware and Intel ME Firmware Implants]] · [[God Mode Unlocked - A Hardware Backdoor in the VIA C3]] · [[Defeating SSL in Practice - The Original sslstrip Test]] · [[A Conspiracy to Kill IE6]] · [[State of Ransomware 2025 (Kaspersky)]] · [[Cost of a Data Breach 2025 (IBM)]] · [[The DNS Unlocker Adware Campaign]] · [[Bypassing a Load Balancer via Nmap Banner Grabbing]] · [[ESXi Hypervisor Ransomware (Babuk, ALPHV, LockBit and Others)]] · [[Smart TVs and Voice Assistants Leaking Private Data]] · [[The Burglar for Hire - Physical Penetration Testing]] · [[The Hafnium Exchange Attack (ProxyLogon)]] · [[NotPetya (2017)]] · [[South Korean Data Centre Fire (858TB Lost, No Backup)]] · [[AI-Coded Malware - Vibe Coding Against Active Directory]] · [[Deepfakes and Fake Fingerprints Beating Biometric Identity Checks]]
+[[The Raspberry Pi in the Network Closet]] · [[The OpenAI-Hugging Face Agentic Breach]] · [[Hacking Slack via postMessage and WebSocket Reconnect]] · [[Conti Ransomware and Intel ME Firmware Implants]] · [[God Mode Unlocked - A Hardware Backdoor in the VIA C3]] · [[Defeating SSL in Practice - The Original sslstrip Test]] · [[A Conspiracy to Kill IE6]] · [[State of Ransomware 2025 (Kaspersky)]] · [[Cost of a Data Breach 2025 (IBM)]] · [[The DNS Unlocker Adware Campaign]] · [[Bypassing a Load Balancer via Nmap Banner Grabbing]] · [[ESXi Hypervisor Ransomware (Babuk, ALPHV, LockBit and Others)]] · [[Smart TVs and Voice Assistants Leaking Private Data]] · [[The Burglar for Hire - Physical Penetration Testing]] · [[The Hafnium Exchange Attack (ProxyLogon)]] · [[NotPetya (2017)]] · [[South Korean Data Centre Fire (858TB Lost, No Backup)]] · [[AI-Coded Malware - Vibe Coding Against Active Directory]] · [[Deepfakes and Fake Fingerprints Beating Biometric Identity Checks]] · [[Fridges Hit by Cyberattack (French Supermarkets, Oct 2026)]] · [[SweynTooth (Bluetooth Low Energy Fuzzing Vulnerabilities)]]
 
 ---
 
@@ -94,9 +99,10 @@ Network · [[Router and NAT Attacks]] · [[Man-in-the-Middle Attacks (ARP, DNS a
 | Windows internals & AD attacks | [[Active Directory]] · [[Kerberos]] · [[Windows Privilege Escalation]] · [[The Hafnium Exchange Attack (ProxyLogon)]] |
 | Identity, SSO & federation | [[Identity and Access Management (IAM)]] · [[Single Sign-On (SSO)]] · [[OAuth 2.0 and the Authorization Code Flow]] · [[Federated Identity (OIDC, SAML and Entra ID)]] |
 | Monitoring at scale | [[SIEM (Security Information and Event Management)]] · [[SOC (Security Operations Centre)]] · [[Signature vs Anomaly Detection]] · [[Windows Event Log and Event Viewer]] |
+| Fuzzing & automated testing | [[Fuzzing]] · [[AFL and AFL++ (American Fuzzy Lop)]] · [[OSS-Fuzz and ClusterFuzz]] · [[Buffer Overflow (Stack Smashing)]] |
 
 ---
 
 ## Source material
 
-Built from `data/` only — 8 lecture decks (L1–L8), 8 weekly reading-source notes, and 5 lab description PDFs (cross-referenced with the previously-run labs' recorded walkthroughs for Labs 01–03). The old wiki is preserved, untouched, in `_old/`.
+Built from `data/` only — 9 lecture decks (L1–L9), 9 weekly reading-source notes, and 5 lab description PDFs (cross-referenced with the previously-run labs' recorded walkthroughs for Labs 01–03). The old wiki is preserved, untouched, in `_old/`.
