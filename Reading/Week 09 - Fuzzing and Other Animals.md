@@ -84,3 +84,4 @@ How to fuzz embedded/IoT firmware: [[AFL and AFL++ (American Fuzzy Lop)|AFL++]] 
 
 - **KnowledgeBase:** [[Fuzzing]] · [[Buffer Overflow (Stack Smashing)]] · [[Stack Canaries]] · [[Adversarial Machine Learning]] · [[AFL and AFL++ (American Fuzzy Lop)]] · [[OSS-Fuzz and ClusterFuzz]] · [[Web Fuzzers (ffuf and wfuzz)]] · [[Protocol Fuzzers (Spike, Fuzzowski and Autodafe)]] · [[Embedded Fuzzing (Renode and Zephyr)]] · [[Fridges Hit by Cyberattack (French Supermarkets, Oct 2026)]] · [[SweynTooth (Bluetooth Low Energy Fuzzing Vulnerabilities)]]
 - **Previous week:** [[Week 08 - Identity and Access Management]]
+- **Next week:** [[Week 10 - Law and Standards]]

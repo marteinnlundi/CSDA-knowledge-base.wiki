@@ -21,6 +21,7 @@ One page per week — a TLDR of that week's assigned readings.
 - [[Week 07 - Windows Inside]]
 - [[Week 08 - Identity and Access Management]]
 - [[Week 09 - Fuzzing and Other Animals]]
+- [[Week 10 - Law and Standards]]
 
 ## Labs
 
@@ -53,6 +54,8 @@ Memory safety & fuzzing · [[Fuzzing]] · [[Stack Canaries]] · [[Adversarial Ma
 Attacker tradecraft · [[Advanced Persistent Threat (APT)]] · [[Remote Access Trojan (RAT)]] · [[Living off the Land]] · [[Jump Host]] · [[Reverse Shell]] · [[Lateral Movement]] · [[Password Spraying and Credential Stuffing]]
 
 Defence & architecture · [[Defence in Depth]] · [[Zero Trust Architecture (Zero Trust Computing)]] · [[Deep Packet Inspection (DPI)]] · [[Simple Network Management Protocol (SNMP)]] · [[IPsec]] · [[Software-Defined Networking (SDN)]] · [[SIEM (Security Information and Event Management)]] · [[SOC (Security Operations Centre)]] · [[Signature vs Anomaly Detection]]
+
+Law, policy & standards · [[Cybersecurity Standards and Frameworks]] · [[RFC and the IETF Standards Process]] · [[GDPR (General Data Protection Regulation)]] · [[Personal Data (GDPR)]] · [[Six Principles of Data Collection (GDPR)]] · [[Consent (GDPR)]] · [[GDPR Data Subject Rights (Access, Erasure and Breach Notification)]] · [[Data Portability (GDPR)]] · [[Privacy by Design (GDPR)]] · [[Data Protection Officer (DPO) and Data Protection Authority (DPA)]] · [[Extra-Territorial Jurisdiction (ETJ)]] · [[Health Data (GDPR)]] · [[NIS1, NIS2 and DORA (EU Network and Information Security Law)]]
 
 ### HowTo — things you need to know how to do
 
@@ -100,9 +103,10 @@ Network · [[Router and NAT Attacks]] · [[Man-in-the-Middle Attacks (ARP, DNS a
 | Identity, SSO & federation | [[Identity and Access Management (IAM)]] · [[Single Sign-On (SSO)]] · [[OAuth 2.0 and the Authorization Code Flow]] · [[Federated Identity (OIDC, SAML and Entra ID)]] |
 | Monitoring at scale | [[SIEM (Security Information and Event Management)]] · [[SOC (Security Operations Centre)]] · [[Signature vs Anomaly Detection]] · [[Windows Event Log and Event Viewer]] |
 | Fuzzing & automated testing | [[Fuzzing]] · [[AFL and AFL++ (American Fuzzy Lop)]] · [[OSS-Fuzz and ClusterFuzz]] · [[Buffer Overflow (Stack Smashing)]] |
+| Law, standards & compliance | [[GDPR (General Data Protection Regulation)]] · [[NIS1, NIS2 and DORA (EU Network and Information Security Law)]] · [[Cybersecurity Standards and Frameworks]] |
 
 ---
 
 ## Source material
 
-Built from `data/` only — 9 lecture decks (L1–L9), 9 weekly reading-source notes, and 5 lab description PDFs (cross-referenced with the previously-run labs' recorded walkthroughs for Labs 01–03). The old wiki is preserved, untouched, in `_old/`.
+Built from `data/` only — 10 lecture decks (L1–L10), 10 weekly reading-source notes, and 5 lab description PDFs (cross-referenced with the previously-run labs' recorded walkthroughs for Labs 01–03). The old wiki is preserved, untouched, in `_old/`.

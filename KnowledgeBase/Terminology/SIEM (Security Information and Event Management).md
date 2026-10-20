@@ -32,7 +32,7 @@ That final ratio is the whole argument for and against SIEM at once.
 
 ## Compliance
 
-SIEM is also pitched as a compliance tool (GDPR, NIS2, PCI): data protection by design, visibility into log data, logging and auditing, breach notification, and a record of data processing. With a warning attached — the SIEM itself holds personally identifiable information, so it can be a GDPR risk in its own right, and retention of logs for security purposes needs a legal basis.
+SIEM is also pitched as a compliance tool ([[GDPR (General Data Protection Regulation)|GDPR]], [[NIS1, NIS2 and DORA (EU Network and Information Security Law)|NIS2]], PCI): data protection by design (see [[Privacy by Design (GDPR)]]), visibility into log data, logging and auditing, breach notification, and a record of data processing. With a warning attached — the SIEM itself holds personally identifiable information, so it can be a GDPR risk in its own right, and retention of logs for security purposes needs a legal basis (see [[Six Principles of Data Collection (GDPR)]]).
 
 ## What it does not fix
 
@@ -43,4 +43,5 @@ Monitoring only helps if you know what you are looking for — see [[Signature v
 - [[SOC (Security Operations Centre)]] · [[Signature vs Anomaly Detection]] · [[Windows Event Log and Event Viewer]]
 - [[Network IDS Tools (Snort, Suricata and Zeek)]] · [[Host IDS Tools (OSSEC and Samhain)]] · [[Network Monitoring Tools (Nagios, Zabbix and rrdtool)]]
 - [[Defence in Depth]] · [[Zero Trust Architecture (Zero Trust Computing)]]
-- Reading: [[Week 08 - Identity and Access Management]]
+- [[GDPR (General Data Protection Regulation)]] · [[NIS1, NIS2 and DORA (EU Network and Information Security Law)]]
+- Reading: [[Week 08 - Identity and Access Management]] · [[Week 10 - Law and Standards]]
