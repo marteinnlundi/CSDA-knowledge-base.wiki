@@ -22,6 +22,7 @@ One page per week — a TLDR of that week's assigned readings.
 - [[Week 08 - Identity and Access Management]]
 - [[Week 09 - Fuzzing and Other Animals]]
 - [[Week 10 - Law and Standards]]
+- [[Week 11 - AI Will Save Us]]
 
 ## Labs
 
@@ -50,6 +51,8 @@ Windows / Active Directory · [[Kerberos]] · [[RADIUS]] · [[LDAP]] · [[PAM (P
 Web & hardware defence mechanisms · [[Same-Origin Policy]] · [[Content Security Policy (CSP)]] · [[HTTP Strict Transport Security (HSTS)]] · [[Intel Management Engine (ME)]]
 
 Memory safety & fuzzing · [[Fuzzing]] · [[Stack Canaries]] · [[Adversarial Machine Learning]]
+
+AI & machine learning · [[Artificial Intelligence, Machine Learning and Deep Learning (AI-ML-DL)]] · [[Large Language Model (LLM) and Tokens]] · [[AI Agents and Coding Agents (Autonomy Levels and SWE-bench)]] · [[Local vs Frontier (Cloud) AI Models and Sycophancy]] · [[Trusting Trust Attack and Diverse Double-Compiling (DDC)]]
 
 Attacker tradecraft · [[Advanced Persistent Threat (APT)]] · [[Remote Access Trojan (RAT)]] · [[Living off the Land]] · [[Jump Host]] · [[Reverse Shell]] · [[Lateral Movement]] · [[Password Spraying and Credential Stuffing]]
 
@@ -83,7 +86,7 @@ Network · [[Router and NAT Attacks]] · [[Man-in-the-Middle Attacks (ARP, DNS a
 
 ### UseCases — real-world scenarios & applications
 
-[[The Raspberry Pi in the Network Closet]] · [[The OpenAI-Hugging Face Agentic Breach]] · [[Hacking Slack via postMessage and WebSocket Reconnect]] · [[Conti Ransomware and Intel ME Firmware Implants]] · [[God Mode Unlocked - A Hardware Backdoor in the VIA C3]] · [[Defeating SSL in Practice - The Original sslstrip Test]] · [[A Conspiracy to Kill IE6]] · [[State of Ransomware 2025 (Kaspersky)]] · [[Cost of a Data Breach 2025 (IBM)]] · [[The DNS Unlocker Adware Campaign]] · [[Bypassing a Load Balancer via Nmap Banner Grabbing]] · [[ESXi Hypervisor Ransomware (Babuk, ALPHV, LockBit and Others)]] · [[Smart TVs and Voice Assistants Leaking Private Data]] · [[The Burglar for Hire - Physical Penetration Testing]] · [[The Hafnium Exchange Attack (ProxyLogon)]] · [[NotPetya (2017)]] · [[South Korean Data Centre Fire (858TB Lost, No Backup)]] · [[AI-Coded Malware - Vibe Coding Against Active Directory]] · [[Deepfakes and Fake Fingerprints Beating Biometric Identity Checks]] · [[Fridges Hit by Cyberattack (French Supermarkets, Oct 2026)]] · [[SweynTooth (Bluetooth Low Energy Fuzzing Vulnerabilities)]]
+[[The Raspberry Pi in the Network Closet]] · [[The OpenAI-Hugging Face Agentic Breach]] · [[Hacking Slack via postMessage and WebSocket Reconnect]] · [[Conti Ransomware and Intel ME Firmware Implants]] · [[God Mode Unlocked - A Hardware Backdoor in the VIA C3]] · [[Defeating SSL in Practice - The Original sslstrip Test]] · [[A Conspiracy to Kill IE6]] · [[State of Ransomware 2025 (Kaspersky)]] · [[Cost of a Data Breach 2025 (IBM)]] · [[The DNS Unlocker Adware Campaign]] · [[Bypassing a Load Balancer via Nmap Banner Grabbing]] · [[ESXi Hypervisor Ransomware (Babuk, ALPHV, LockBit and Others)]] · [[Smart TVs and Voice Assistants Leaking Private Data]] · [[The Burglar for Hire - Physical Penetration Testing]] · [[The Hafnium Exchange Attack (ProxyLogon)]] · [[NotPetya (2017)]] · [[South Korean Data Centre Fire (858TB Lost, No Backup)]] · [[AI-Coded Malware - Vibe Coding Against Active Directory]] · [[Deepfakes and Fake Fingerprints Beating Biometric Identity Checks]] · [[Fridges Hit by Cyberattack (French Supermarkets, Oct 2026)]] · [[SweynTooth (Bluetooth Low Energy Fuzzing Vulnerabilities)]] · [[How People Use ChatGPT (OpenAI-NBER Usage Study 2025)]]
 
 ---
 
@@ -104,9 +107,10 @@ Network · [[Router and NAT Attacks]] · [[Man-in-the-Middle Attacks (ARP, DNS a
 | Monitoring at scale | [[SIEM (Security Information and Event Management)]] · [[SOC (Security Operations Centre)]] · [[Signature vs Anomaly Detection]] · [[Windows Event Log and Event Viewer]] |
 | Fuzzing & automated testing | [[Fuzzing]] · [[AFL and AFL++ (American Fuzzy Lop)]] · [[OSS-Fuzz and ClusterFuzz]] · [[Buffer Overflow (Stack Smashing)]] |
 | Law, standards & compliance | [[GDPR (General Data Protection Regulation)]] · [[NIS1, NIS2 and DORA (EU Network and Information Security Law)]] · [[Cybersecurity Standards and Frameworks]] |
+| AI, agents & AI attacks | [[AI Agents and Coding Agents (Autonomy Levels and SWE-bench)]] · [[Adversarial Machine Learning]] · [[Trusting Trust Attack and Diverse Double-Compiling (DDC)]] |
 
 ---
 
 ## Source material
 
-Built from `data/` only — 10 lecture decks (L1–L10), 10 weekly reading-source notes, and 5 lab description PDFs (cross-referenced with the previously-run labs' recorded walkthroughs for Labs 01–03). The old wiki is preserved, untouched, in `_old/`.
+Built from `data/` only — 11 lecture decks (L1–L11), 11 weekly reading-source notes, and 5 lab description PDFs (cross-referenced with the previously-run labs' recorded walkthroughs for Labs 01–03). The old wiki is preserved, untouched, in `_old/`.

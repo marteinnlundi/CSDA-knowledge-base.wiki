@@ -29,4 +29,5 @@ The old model is the lecture's own image: **firewalls as Gandalf on the bridge a
 
 - [[Quis Custodiet Ipsos Custodes]] · [[Fischer Consensus (FLP Impossibility)]] · [[Defence in Depth]]
 - [[Advanced Persistent Threat (APT)]] · [[Remote Access Trojan (RAT)]]
-- Reading: [[Week 07 - Windows Inside]]
+- [[Adversarial Machine Learning]] — Week 11 re-raises the same "don't trust any single input" problem, this time with the model itself as an untrusted input.
+- Reading: [[Week 07 - Windows Inside]] · [[Week 11 - AI Will Save Us]]

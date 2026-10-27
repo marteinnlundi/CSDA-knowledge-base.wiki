@@ -81,3 +81,4 @@ A plain-language law-firm summary of NIS2: the size thresholds (essential ≈ 25
 - **KnowledgeBase:** [[Cybersecurity Standards and Frameworks]] · [[RFC and the IETF Standards Process]] · [[GDPR (General Data Protection Regulation)]] · [[Personal Data (GDPR)]] · [[Six Principles of Data Collection (GDPR)]] · [[Consent (GDPR)]] · [[GDPR Data Subject Rights (Access, Erasure and Breach Notification)]] · [[Data Portability (GDPR)]] · [[Privacy by Design (GDPR)]] · [[Data Protection Officer (DPO) and Data Protection Authority (DPA)]] · [[Extra-Territorial Jurisdiction (ETJ)]] · [[Health Data (GDPR)]] · [[NIS1, NIS2 and DORA (EU Network and Information Security Law)]]
 - [[Advanced Persistent Threat (APT)]] · [[Categories of Security Threat]] · [[Zero Trust Architecture (Zero Trust Computing)]]
 - **Previous week:** [[Week 09 - Fuzzing and Other Animals]]
+- **Next week:** [[Week 11 - AI Will Save Us]]
